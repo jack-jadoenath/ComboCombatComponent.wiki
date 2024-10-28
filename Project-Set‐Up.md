@@ -1,4 +1,4 @@
-This part of the guide will teach you how to set up the CombatComponent
+This part of the guide will teach you how to set up the CombatComponent project files.
 
 # Epic Games Launcher Set up
 If you purchased the pack on Fab.com, it should appear in Library tab under "Fab Library" on the Epic Games Launcher.
