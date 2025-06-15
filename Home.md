@@ -4,6 +4,9 @@ Here, you'll find the wiki that helps you set-up & use the CombatComponent I cre
 
 Thanks for checking out my ComboCombatComponent!
 
+https://www.fab.com/listings/cba9c6bf-42a0-44f6-a355-fd3ae9385bae
+https://soljack.itch.io/jacks-combat-component
+
 ![HighresScreenshot00000](https://github.com/user-attachments/assets/1591a2d6-10fb-4304-89f5-78c73c4562cd)
 
 For questions, please email at: unjustdevinfo@gmail.com
